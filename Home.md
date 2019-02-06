@@ -8,6 +8,12 @@
 In order to design and built a musical robot,one must obtain a myriad of crucial skills for the interdisciplinary artform including knowledge of acoustics,electrical engineering,computer science,mechanical engineering and machining(how to use a mill,lathe and weilding equipment).
 
 ## Information source
+⦁ Robot musician
+https://youtu.be/oMFUqMApfnY
+The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trompet not a sound recorded.
+
+⦁ Xylophone robot
+https://youtu.be/Isv2LMkVfgs
 
 
 
