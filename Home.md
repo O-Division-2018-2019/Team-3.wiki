@@ -103,4 +103,15 @@ Online market places:
 1. Robokart
 1. .https://www.amazon.in/Enterprises-Musical-Robot-Lighting-Multi/dp/B074CK2NKX
 1. https://www.flipkart.com/radhe-musical-robot/p/itmffs6augxhwnyz?pid=MTYF2HXX5ZMS2RTT&lid=LSTMTYF2HXX5ZMS2RTTK2J6J3&marketplace=FLIPKART&srno=b_1_32&otracker=browse&fm=organic&iid=c38644c6-c1ff-4ba8-91b3-be1802c38f6f.MTYF2HXX5ZMS2RTT.SEARCH
+
+## Calculate cost estimation.
+
+|sl.no|Parts|Cost|
+|-----|-----|----|
+|1.|Arduino and USB|920|
+|2.|Stepper motor|235|
+|3.|Servo motor|190|
+|4.|Motor driver|220|
+|5.|Other components|400|
+|Total|1965|
  
