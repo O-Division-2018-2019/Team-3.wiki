@@ -22,7 +22,8 @@ The reason to build a robotic drum is because it is plain super-awesome. It keep
 
 1. Robotic piano
 https://youtu.be/fmTlPdHvGRI
-Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them.
+We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.The mechanical-electrical system we utilise is composed of computer based controllers,where two sets of linear motors sharing the same driver board are used for drive two palms.
+
 
 ## Existing solution: 
 
@@ -43,5 +44,6 @@ https://youtu.be/YaK8uRzBlIE
 
 1. Robotic piano
 https://youtu.be/3YZLDmS3Xy0
+We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.
 
 
