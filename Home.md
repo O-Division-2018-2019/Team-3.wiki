@@ -22,17 +22,9 @@ The reason to build a robotic drum is because it is plain super-awesome. It keep
 
 1. Robotic piano
 https://youtu.be/fmTlPdHvGRI
+Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them.
 
-
-
-
-
-
-
-
-
-
-
+## Existing solution:### 
 
 1. Robot Tabla
 
