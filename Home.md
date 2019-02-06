@@ -9,10 +9,16 @@ In order to design and built a musical robot,one must obtain a myriad of crucial
 
 ## Information source
 1.  Robot trumpet
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/6f/Toyota_Robot_at_Toyota_Kaikan_f.jpg)
+
 https://youtu.be/oMFUqMApfnY
 The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
 
 1.  Xylophone robot
+
+![](http://cdn.instructables.com/F8D/RVC2/IMTGIIX6/F8DRVC2IMTGIIX6.RECTANGLE1.jpg)
+
 https://youtu.be/Isv2LMkVfgs
 Xylophone is a great way to put our milling machine to use cutting the bar for each note and using lathe for solenoid forms and skill slugs.We found that the tightness with which the bar is held dramatically affects the sound of the instrument. 
 
