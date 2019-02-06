@@ -15,3 +15,20 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
 |10.|should the machine give the notification?|yes|function|
 |11.|should the machine contain built in sensors to start performing?|yes|function|
+
+## Identifing clients objectives
+|sl.no|Objectives|
+|---|--|
+|1.|machine should be user friendly|
+|2. |machine should work efficiently|
+|3. |machine should be afforable|
+|4. |machine should be durable|
+ 
+## priortize the identified design objectives
+|0bjectives|size|time|cost|performance|scoring|
+|---|---|--|--|--|--|
+|size|***|00|01|00|01|
+|time|00|***|00|02|02|
+|cost|01|00|***|02|03|
+|performance|01|01|02|***|04|
+ ## rank the objectives in order of decreasing value of importance and list it
