@@ -20,6 +20,11 @@ Xylophone is a great way to put our milling machine to use cutting the bar for e
 https://youtu.be/derm_641ILo
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
 
+1. Robotic piano
+https://youtu.be/fmTlPdHvGRI
+
+
+
 
 
 
