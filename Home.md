@@ -35,6 +35,13 @@ The robot is playing a musical instrument by the mechanism similar to human.The 
 1. Robot guitar
 The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
 
+## DIY projects
 
+1. Robotic drum 
+The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
+https://youtu.be/YaK8uRzBlIE
+
+1. Robotic piano
+https://youtu.be/3YZLDmS3Xy0
 
 
