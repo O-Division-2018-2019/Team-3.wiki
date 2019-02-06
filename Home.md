@@ -38,12 +38,14 @@ The Robot Guitar appears to have the standard four knobs for individual pickup v
 
 ## DIY projects
 
-1. Robotic drum 
+1. Robotic drum
+https://youtu.be/YaK8uRzBlIE 
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
-https://youtu.be/YaK8uRzBlIE
+
 
 1. Robotic piano
 https://youtu.be/3YZLDmS3Xy0
 We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.
 
-
+1. Robotic guitar
+https://youtu.be/DBqdnujBSpI
