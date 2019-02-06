@@ -106,7 +106,7 @@ Online market places:
 
 ## Calculate cost estimation.
 
-|sl.no|Parts|Cost|1. 
+|sl.no|Parts|Cost|
 |-----|-----|----|
 |1.|Arduino and USB|920|
 |2.|Stepper motor|235|
