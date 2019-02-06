@@ -32,7 +32,8 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 1. Robot flute
 The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
 
-
+1. Robot guitar
+The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
 
 
 
