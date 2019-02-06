@@ -29,7 +29,8 @@ Made a simple robotic one finger piano plinker using two servos, Arduino Uno, so
 1. Robot Tabla
 This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
 
-
+1. Robot flute
+The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
 
 
 
