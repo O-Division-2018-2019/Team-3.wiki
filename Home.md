@@ -8,9 +8,9 @@
 In order to design and built a musical robot,one must obtain a myriad of crucial skills for the interdisciplinary artform including knowledge of acoustics,electrical engineering,computer science,mechanical engineering and machining(how to use a mill,lathe and weilding equipment).
 
 ## Information source
-1.  Robot musician
+1.  Robot trumpet
 https://youtu.be/oMFUqMApfnY
-The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trompet not a sound recorded.
+The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
 
 1.  Xylophone robot
 https://youtu.be/Isv2LMkVfgs
@@ -35,6 +35,10 @@ The robot is playing a musical instrument by the mechanism similar to human.The 
 
 1. Robot guitar
 The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
+
+1. Robot trumpet
+The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
+
 
 ## DIY projects
 
