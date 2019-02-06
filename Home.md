@@ -70,4 +70,35 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |6.|Circuit board|Base plate insulating material separated from the conductive copper foil surface layer|https://www.techopedia.com/|
 
 ## What direct solutions are available for the need statements given for you? List solutions with images and brief description with proper citation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Observe in local market, online market, and various labs of the college and in and around your locality to find out   relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+Local market places :
+
+1. Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+1. Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+Online market places:
+1. Amazon India
+1. Flipkart
+1. Bangood
+1. Robokart
  
