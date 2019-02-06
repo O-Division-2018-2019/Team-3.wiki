@@ -31,9 +31,16 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |time|00|***|00|02|02|
 |cost|01|00|***|02|03|
 |performance|01|01|02|***|04|
- ## rank the objectives in order of decreasing value of importance and list it
+ ## Rank the objectives in order of decreasing value of importance and list it
 1. kind of instrument to be played
 1. purpose of construction of robot
 1. mode of power
-## problem defination version 1.1
+## Problem defination version 1.1
 As per the clients need robot musician is to be prepared that is able to entertain large crowd ,can work on electricity\solar\battery.It can be able to play piano\keyboard\drum continously.
+## 1.2 Identify contraints
+1. budget for construction of robot musician
+1. size of robot
+1. weight of the robot 
+1. place where the robot wil be placed
+## Problem defination version 1.2
+As per the client needs a robot musician is to be made that is compact,weight less than 15kg the machine should meet the budget of 5000/- the machine can be mobile and can be placed outdoor\indoor to entertain audience.
