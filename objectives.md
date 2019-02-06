@@ -24,7 +24,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |3. |machine should be afforable|
 |4. |machine should be durable|
  
-## priortize the identified design objectives
+## priortize the identified design objectives(PCC)
 |0bjectives|size|time|cost|performance|scoring|
 |---|---|--|--|--|--|
 |size|***|00|01|00|01|
@@ -32,3 +32,8 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |cost|01|00|***|02|03|
 |performance|01|01|02|***|04|
  ## rank the objectives in order of decreasing value of importance and list it
+1. kind of instrument to be played
+1. purpose of construction of robot
+1. mode of power
+## problem defination version 1.1
+As per the clients need robot musician is to be prepared that is able to entertain large crowd ,can work on electricity\solar\battery.It can be able to play piano\keyboard\drum continously.
