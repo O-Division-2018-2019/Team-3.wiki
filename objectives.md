@@ -1,7 +1,6 @@
 # Need Statement
-for an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience
-## Designers:students of kletech
-## Clients:Machine owner
+for an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience  Designers:students of kletech
+###  Clients:Machine owner
 |sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
 |1.| what kind of instruments to be played?|drum\piano|objective|
@@ -15,6 +14,13 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
 |10.|should the machine give the notification?|yes|function|
 |11.|should the machine contain built in sensors to start performing?|yes|function|
+
+## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
+|sl.no|observation and lit.survey|requirements|
+|----|---|---|
+|1. |Depending on budget for the machine|the cost of the machine should be around Rs.5000\-|
+|2. |Based on the place where the machine should be placed|it should be waterproof|
+|3. |Based on the power mode|it should work on the battery\electricity or solar power|
 
 ## Identifing clients objectives
 |sl.no|Objectives|
