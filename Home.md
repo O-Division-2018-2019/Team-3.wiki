@@ -33,7 +33,7 @@ The reason to build a robotic drum is because it is plain super-awesome. It keep
 
 ![](https://i.ytimg.com/vi/IwuiOwZrzCM/hqdefault.jpg)
 
-https://youtu.be/fmTlPdHvGRI
+https://youtu.be/9wkYwee3KFA
 We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.The mechanical-electrical system we utilise is composed of computer based controllers,where two sets of linear motors sharing the same driver board are used for drive two palms.
 
 
