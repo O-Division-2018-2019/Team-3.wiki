@@ -28,9 +28,11 @@ We would like to have the electronic keyboard playing robot developed by this pr
 ## Existing solution: 
 
 1. Robot Tabla
+https://youtu.be/ONOWUphdeck
 This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
 
 1. Robot flute
+https://youtu.be/lYDW2A5-Cbw
 The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
 
 1. Robot guitar
@@ -47,9 +49,12 @@ The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators nee
 https://youtu.be/YaK8uRzBlIE 
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
 
-
 1. Robotic piano
 https://youtu.be/3YZLDmS3Xy0
 We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.
 
-1. Robotic guitar
+1. Robotic tabla
+https://youtu.be/R1Wv_NV-yWE
+This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
+
+
