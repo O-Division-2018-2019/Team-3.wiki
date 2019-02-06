@@ -15,23 +15,23 @@ In order to design and built a musical robot,one must obtain a myriad of crucial
 https://youtu.be/oMFUqMApfnY
 The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
 
-1.  Xylophone robot
+2.  Xylophone robot
 
 ![](http://cdn.instructables.com/F8D/RVC2/IMTGIIX6/F8DRVC2IMTGIIX6.RECTANGLE1.jpg)
 
 https://youtu.be/Isv2LMkVfgs
 Xylophone is a great way to put our milling machine to use cutting the bar for each note and using lathe for solenoid forms and skill slugs.We found that the tightness with which the bar is held dramatically affects the sound of the instrument. 
 
-1. Robotic drum
+3. Robotic drum
 
-http://farm1.staticflickr.com/214/508250863_0fdf05e58c_z.jpg
+![](http://farm1.staticflickr.com/214/508250863_0fdf05e58c_z.jpg)
 
 https://youtu.be/derm_641ILo
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
 
 1. Robotic piano
 
-https://i.ytimg.com/vi/IwuiOwZrzCM/hqdefault.jpg
+![](https://i.ytimg.com/vi/IwuiOwZrzCM/hqdefault.jpg)
 
 https://youtu.be/fmTlPdHvGRI
 We would like to have the electronic keyboard playing robot developed by this project to play the keyboard with anthropomorphic approach.While utilising linear motor ,steeper motor and pneumatic cylinder to control the mechanism of music playing robot.The mechanical-electrical system we utilise is composed of computer based controllers,where two sets of linear motors sharing the same driver board are used for drive two palms.
@@ -59,9 +59,7 @@ The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators nee
 ## DIY projects
 
 1. Robotic drum
-
 https://youtu.be/YaK8uRzBlIE 
-
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication.
 
 1. Robotic piano
