@@ -66,3 +66,5 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |2. |DC motor|DC motor is a electrical machine which converts electrical energy into mechanical energy|http://ww1.electronics-tutorial.com/|
 |3. |Servo motor|A servo motor is an actuator that allows for presice control of angular or linear position,velocity and acceleration|https://www.freetronics.com.au/|
 |4.|Stepper motors|Stepper motor is a motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to motor|https://www.freetronics.com.au/|
+|5.|Stepper motor driver ULN2003|To drive high current loads using digital logic circuits like Arduino|https://www.theengineeringprojects.com/|
+|6.|Circuit board|Base plate insulating material separated from the conductive copper foil surface layer|https://www.techopedia.com/|
