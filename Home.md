@@ -75,7 +75,7 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 
 
 
-
+1. 
 
 
 
@@ -106,7 +106,7 @@ Online market places:
 
 ## Calculate cost estimation.
 
-|sl.no|Parts|Cost|
+|sl.no|Parts|Cost|1. 
 |-----|-----|----|
 |1.|Arduino and USB|920|
 |2.|Stepper motor|235|
@@ -115,3 +115,4 @@ Online market places:
 |5.|Other components|400|
 |Total|1965|
  
+
