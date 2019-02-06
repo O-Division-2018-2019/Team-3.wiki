@@ -14,7 +14,7 @@ The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators nee
 
 1.  Xylophone robot
 https://youtu.be/Isv2LMkVfgs
-Xylophone is a great way to put our milling machine to use cutting the bar for each note and using lathe for solenoid forms and skill slugs.We found that the tightness with which the bar is held dramatically affects the sound of the instrument.
+Xylophone is a great way to put our milling machine to use cutting the bar for each note and using lathe for solenoid forms and skill slugs.We found that the tightness with which the bar is held dramatically affects the sound of the instrument. 
 
 1. Robotic drum
 https://youtu.be/derm_641ILo
