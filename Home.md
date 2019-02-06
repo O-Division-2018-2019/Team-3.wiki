@@ -63,4 +63,4 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |sl.no|Components/parts used|Mechanism/principle identified|Links|
 |-----|---------------------|------------------------------|-----|
 |1. |Arduino mega|Arduino is an open source micro controller which can be programmed|http://forum.arduino.cc/|
-|1. |DC motor|electrical machine which converts electrical energy into mechanical energy|www.electronic-tutorial.com|
+|1. |DC motor|electrical machine which converts electrical energy into mechanical energy|http://ww1.electronics-tutorial.com/|
