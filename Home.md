@@ -63,4 +63,5 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |sl.no|Components/parts used|Mechanism/principle identified|Links|
 |-----|---------------------|------------------------------|-----|
 |1. |Arduino mega|Arduino is an open source micro controller which can be programmed|http://forum.arduino.cc/|
-|1. |DC motor|electrical machine which converts electrical energy into mechanical energy|http://ww1.electronics-tutorial.com/|
+|1. |DC motor|DC motor is a electrical machine which converts electrical energy into mechanical energy|http://ww1.electronics-tutorial.com/|
+|1. |Servo motor|A servo motor is an actuator that allows for presice control of angular or linear position,velocity and acceleration|https://www.freetronics.com.au/|
