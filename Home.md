@@ -75,17 +75,17 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 
 
 
-1.Sensors(Based on the requirement of the project)
-2.Actuators(Motors-servo/stepper/both,wheels/Robotic limbs etc)
-3.Connecting wires
-4.Diodes(LED/RGB)-as many as required
-5.Resistor
-6.Capacitor
-7.Transistor
-8.Power source(DC batteries-Most of the projects)(AC rarely used only when required for complex task)
-9.Integrated circuits or microcontroller
-10.Switches
-11.Other basic laboratory resources like Breadboard,soldering kit and basic tool kit 
+1. Sensors(Based on the requirement of the project)
+1. Actuators(Motors-servo/stepper/both,wheels/Robotic limbs etc)
+1. Connecting wires
+1. Diodes(LED/RGB)-as many as required
+1. Resistor
+1. Capacitor
+1. Transistor
+1. Power source(DC batteries-Most of the projects)(AC rarely used only when required for complex task)
+1. Integrated circuits or microcontroller
+1. Switches
+* Other basic laboratory resources like Breadboard,soldering kit and basic tool kit 
 
 
 
