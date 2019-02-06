@@ -33,6 +33,7 @@ https://youtu.be/fmTlPdHvGRI
 
 
 
+
 1. Robot Tabla
 
 This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
