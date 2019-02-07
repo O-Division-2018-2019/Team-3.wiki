@@ -43,11 +43,12 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |switch tunes swiftly|02|00|***|00|02|
 |safety|00|01|00|***|01|
  ## Rank the objectives in order of decreasing value of importance and list it
-1. kind of instrument to be played
-1. purpose of construction of robot
-1. mode of power
+1. robot should entertain the crowd with pleasant music.
+2. robot should be able to switch between the tunes swiftly.
+3. robot should be safe to use.
+4.drum can be detachable.
 ## Problem defination version 1.1
-As per the clients need robot musician is to be prepared that is able to entertain large crowd ,can work on electricity\solar\battery.It can be able to play piano\keyboard\drum continously.
+As per the clients need,a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.
 ## 1.2 Identify contraints
 1. budget for construction of robot musician
 1. size of robot
