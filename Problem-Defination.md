@@ -4,16 +4,16 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 ###  Clients:Machine owner
 |sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
-|1.| what kind of instruments to be played?|drum|objective|
-|2. |what is the budget for construction of robot musician?|Not more than rs.5000|constraint|
+|1.| which instrument you want the robot to play?|drum|objective|
+|2. |what is your budget ?|Not more than rs.5000|constraint|
 |3. |what should be the size of the robot?|1*1*1(in feet)|constraint|
 |4. |what should be the mode of power?|electricity\battery|objective|
 |5. |should the machine be mobile?|not nessecary|function|
-|6.|what should be the duration of instrument to be played?|min 5 hours|constraint|
+|6.|what should be the duration of instrument to be played in a single stretch?|min 5 hours|constraint|
 |7.|what should be the weight of the robot?|less than 15kg|constraint|
-|8.|what is the purpose of construction of robot?|entertain audience|objective|
+|8.|what is the purpose of construction of robot?|to entertain audience with pleasant music|objective|
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
-|10.|types of drums to be played|bass drum,high tom|function|
+|10.|what type of drum to be played|bass drum/high tom|function|
 |11.|tunes to be played by the robot|selection of user|function|
 |12.|do you require any indication while shifting from one beat to another?|yes,it should give sound\light indication|function|
 
