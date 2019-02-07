@@ -4,35 +4,36 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 ###  Clients:Machine owner
 |sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
-|1.| what kind of instruments to be played?|drum\piano|objective|
+|1.| what kind of instruments to be played?|drum|objective|
 |2. |what is the budget for construction of robot musician?|Not more than rs.5000|constraint|
-|3. |what should be the size of the robot?|depends on the instrument|constraint|
-|4. |what should be the mode of power?|electricity\solar|objective|
+|3. |what should be the size of the robot?|1*1*1(in feet)|constraint|
+|4. |what should be the mode of power?|electricity\battery|objective|
 |5. |should the machine be mobile?|not nessecary|function|
-|6.|what should be the duration of instrument to be played?|min 5 hours|function|
+|6.|what should be the duration of instrument to be played?|min 5 hours|constraint|
 |7.|what should be the weight of the robot?|less than 15kg|constraint|
 |8.|what is the purpose of construction of robot?|entertain audience|objective|
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
 |10.|should the machine give the notification?|yes|function|
 |11.|should the machine contain built in sensors to start performing?|yes|function|
+|12.|should it be portable?|yes|objective|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
 |----|---|---|
 |1. |Depending on budget for the machine|the cost of the machine should be around Rs.5000\-|
 |2. |Based on the place where the machine should be placed|it should be waterproof|
-|3. |Based on the power mode|it should work on the battery\electricity or solar power|
+|3. |Based on the power mode|it should work on the battery\electricity |
 
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1.|machine should be user friendly|
-|2. |machine should work efficiently|
+|1.|the robot will be designed to play drums|
+|2. |robot should work on electricity\battery|
 |3. |machine should be afforable|
-|4. |machine should be durable|
+|4. |robot  should be portable|
  
 ## priortize the identified design objectives(PCC)
-|0bjectives|size|time|cost|performance|scoring|
+|0bjectives|design|portable|cost efficient||scoring|
 |---|---|--|--|--|--|
 |size|***|00|01|00|01|
 |time|00|***|00|02|02|
