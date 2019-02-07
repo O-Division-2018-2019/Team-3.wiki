@@ -61,8 +61,8 @@ As per the clients need,a robot musician is to be prepared that is able to enter
 As per the client needs a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.the budget of robot shouldn't exceed 5000\-,the robot should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kgs,robot can be place outdoor or indoor based on the situations,the robot should be constructed in such a way that its able to play the instrument for minimum 2 hours in a single stretch .
 ## Functions:
 1. mobility of the machine.
-1. duration of the instrument to be played.
-1. notifications given by the machine.
-1. built-in sensors to start performing.
+1. drum to be played(bass drum\high tom).
+1. beats must be played as instructed by the user.
+1. it should give sound \light indication while shifting from one beat to another.
 ## Problem defination version 1.3:
-As per the clients need a robot musician is to be prepared which can be mobile,can give notifications regarding power down etc.It might also contain a built in sensors to start performing .The robot should play the instrument for atleast 5hours continously.
+As per the clients need a robot musician is to be prepared  that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.the budget of robot shouldn't exceed 5000\-,the robot should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kgs,robot can be place outdoor or indoor based on the situations,the robot should be constructed in such a way that its able to play the instrument for minimum 2 hours in a single stretch .it should be mobile,plays(bass drum\high tom),plays the beat instructed by user,gives sound \light indication while shifting from one beat to another
