@@ -6,11 +6,11 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |---|---|---|---|
 |1.| which instrument you want the robot to play?|drum|objective|
 |2. |what is your budget ?|Not more than rs.5000|constraint|
-|3. |what should be the size of the robot?|1*1*1(in feet)|constraint|
+|3. |what should be the size of the robot?|1x1x1(in feet)|constraint|
 |4. |what should be the mode of power?|electricity\battery|objective|
 |5. |should the machine be mobile?|not nessecary|function|
-|6.|what should be the duration of instrument to be played in a single stretch?|min 5 hours|constraint|
-|7.|what should be the weight of the robot?|less than 15kg|constraint|
+|6.|what should be the duration of instrument to be played in a single stretch?|minimum 10 min|constraint|
+|7.|what should be the weight of the robot?|less than 5kg|constraint|
 |8.|what is the purpose of construction of robot?|to entertain audience with pleasant music|objective|
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
 |10.|what type of drum to be played|bass drum/high tom|function|
@@ -21,9 +21,10 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
 |----|---|---|
-|1. |Depending on budget for the machine|the cost of the machine should be around Rs.5000\-|
-|2. |Based on the place where the machine should be placed|it should be waterproof|
-|3. |Based on the power mode|it should work on the battery\electricity |
+|1. |Depending on budget for the robot,the cost of the machine should be around Rs.5000\-|prepare robot within 4000\-|
+|2. |Based on clients need robot should perform  on specified instruments|robot should play drum|
+|3. |according to client ,robot should perform single tune for 10min |robot should function for 10 min |
+|4.|based on clients need,robot should be easily shifted from one place to another|robot weight should not exceed 5 kgs|
 
 ## Identifing clients objectives
 |sl.no|Objectives|
