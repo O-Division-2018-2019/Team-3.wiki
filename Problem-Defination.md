@@ -46,6 +46,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 1. robot should entertain the crowd with pleasant music.
 2. robot should be able to switch between the tunes swiftly.
 3. robot should be safe to use.
+
 4.drum can be detachable.
 ## Problem defination version 1.1
 As per the clients need,a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.
