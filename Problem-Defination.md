@@ -13,9 +13,9 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |7.|what should be the weight of the robot?|less than 15kg|constraint|
 |8.|what is the purpose of construction of robot?|entertain audience|objective|
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
-|10.|should the machine give the notification?|yes|function|
-|11.|should the machine contain built in sensors to start performing?|yes|function|
-|12.|should it be portable?|yes|objective|
+|10.|types of drums to be played|bass drum,high tom|function|
+|11.|tunes to be played by the robot|selection of user|function|
+|12.|do you require any indication while shifting from one beat to another?|yes,it should give sound\light indication|function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
