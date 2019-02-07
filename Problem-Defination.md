@@ -16,6 +16,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |10.|what type of drum to be played|bass drum/high tom|function|
 |11.|tunes to be played by the robot|selection of user|function|
 |12.|do you require any indication while shifting from one beat to another?|yes,it should give sound\light indication|function|
+|13.|should the drum be fixed to the robot?|detachable|objective|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
