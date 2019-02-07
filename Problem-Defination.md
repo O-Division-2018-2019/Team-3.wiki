@@ -9,7 +9,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |3. |what should be the size of the robot?|1x1x1(in feet)|constraint|
 |4. |what should be the mode of power?|electricity\battery|objective|
 |5. |should the machine be mobile?|not nessecary|function|
-|6.|what should be the duration of instrument to be played in a single stretch?|minimum 10 min|constraint|
+|6.|what should be the duration of instrument to be played in a single stretch?|minimum 2 hours|constraint|
 |7.|what should be the weight of the robot?|less than 5kg|constraint|
 |8.|what is the purpose of construction of robot?|to entertain audience with pleasant music|objective|
 |9.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
@@ -17,14 +17,15 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |11.|tunes to be played by the robot|selection of user|function|
 |12.|do you require any indication while shifting from one beat to another?|yes,it should give sound\light indication|function|
 |13.|should the drum be fixed to the robot?|detachable|objective|
+|14.|machine should be ready by?| 2 months|constraint|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
 |----|---|---|
-|1. |Depending on budget for the robot,the cost of the machine should be around Rs.5000\-|prepare robot within 4000\-|
+|1. |Depending on budget for the robot,the cost of the machine should be around Rs.5000\-|prepare robot within 5000\-|
 |2. |Based on clients need robot should perform  on specified instruments|robot should play drum|
-|3. |according to client ,robot should perform single tune for 10min |robot should function for 10 min |
-|4.|based on clients need,robot should be easily shifted from one place to another|robot weight should not exceed 5 kgs|
+|3.|based on clients need,robot should be easily shifted from one place to another|robot weight should not exceed 5 kgs|
+|4.|based on clients need, robot should play pleasant tunes|should be able to play pleasant tunes|
 
 ## Identifing clients objectives
 |sl.no|Objectives|
@@ -46,17 +47,18 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 1. robot should entertain the crowd with pleasant music.
 2. robot should be able to switch between the tunes swiftly.
 3. robot should be safe to use.
-
 4.drum can be detachable.
 ## Problem defination version 1.1
 As per the clients need,a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.
 ## 1.2 Identify contraints
-1. budget for construction of robot musician
-1. size of robot
-1. weight of the robot 
-1. place where the robot wil be placed
+1. budget for construction of robot musician should be less than 5000\-
+2. the dimensions of the robot should roughly be 1x1x1 feet
+3. weight of the robot shoudn't exceed 5 kgs
+4. robot wil be placed outdoor\indoor based on situations.
+5.duration of the instrument to be played in a single stretch is 2 hours minimum.
+
 ## Problem defination version 1.2
-As per the client needs a robot musician is to be made that is compact,weight less than 15kg the machine should meet the budget of 5000/- the machine can be mobile and can be placed outdoor\indoor to entertain audience.
+As per the client needs a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.the budget of robot shouldn't exceed 5000\-,the robot should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kgs,robot can be place outdoor or indoor based on the situations,the robot should be constructed in such a way that its able to play the instrument for minimum 2 hours in a single stretch .
 ## Functions:
 1. mobility of the machine.
 1. duration of the instrument to be played.
