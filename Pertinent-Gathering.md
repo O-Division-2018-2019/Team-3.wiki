@@ -47,7 +47,7 @@ We would like to have the electronic keyboard playing robot developed by this pr
 https://youtu.be/ONOWUphdeck
 This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
 
-1. Robot flute
+2. Robot flute
 
 ![](https://i1.wp.com/cdn.makezine.com/uploads/2008/11/wf-4riv.jpg?resize=333%2C501)
 
@@ -55,14 +55,14 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 https://youtu.be/lYDW2A5-Cbw
 The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
 
-1. Robot guitar
+3. Robot guitar
 
 ![](https://i.ytimg.com/vi/DBqdnujBSpI/maxresdefault.jpg)
 
 https://youtu.be/DBqdnujBSpI
 The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
 
-1. Robot trumpet
+4. Robot trumpet
 
 ![](https://www.normans.co.uk/blog/wp-content/uploads/2014/04/Robot-trumpet.jpg)
 
