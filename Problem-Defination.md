@@ -29,18 +29,19 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1.|the robot will be designed to play drums|
+|1.|the robot should play drum|
 |2. |robot should work on electricity\battery|
-|3. |machine should be afforable|
-|4. |robot  should be portable|
- 
+|3. |robot should entertain the crowd with pleasant music|
+|4. |drum can be detachable|
+|5.|it should be able to switch between tunes with less gap|
+|6.|it should be safe to use|
 ## priortize the identified design objectives(PCC)
-|0bjectives|design|portable|cost efficient||scoring|
+|0bjectives|entertaining|detachable|switching tunes swiftly|safety|scoring|
 |---|---|--|--|--|--|
-|size|***|00|01|00|01|
-|time|00|***|00|02|02|
-|cost|01|00|***|02|03|
-|performance|01|01|02|***|04|
+|entertaining|***|00|03|01|04|
+|detachable|00|***|00|01|01|
+|switch tunes swiftly|02|00|***|00|02|
+|safety|00|01|00|***|01|
  ## Rank the objectives in order of decreasing value of importance and list it
 1. kind of instrument to be played
 1. purpose of construction of robot
