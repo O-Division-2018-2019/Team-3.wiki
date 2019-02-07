@@ -105,7 +105,8 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |5.|Stepper motor driver ULN2003|To drive high current loads using digital logic circuits like Arduino|https://www.theengineeringprojects.com/|
 |6.|Circuit board|Base plate insulating material separated from the conductive copper foil surface layer|https://www.techopedia.com/|
 
-## What direct solutions are available for the need statements given for you? List solutions with images and brief description with proper citation:
+## What direct solutions are available for the need statements given for you?
+ List solutions with images and brief description with proper citation:
 
 ![](https://i2-prod.mirror.co.uk/incoming/article7303161.ece/ALTERNATES/s1200/Musically-gifted-robot-plays-Stevie-Wonders-I-Just-Called-To-Say-I-Love-You-on-the-piano.jpg)
 
