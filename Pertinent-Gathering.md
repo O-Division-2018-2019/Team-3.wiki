@@ -7,7 +7,7 @@
  A robot musician is a sound making device that automatically create music with the use of mechanical parts and electronic parts sucha as motors.Innovators in academic entertainment and art circles have been designing schemes that are useful to the computer music society.Research in robotic musicianship opens the door for new and interesting methods of creating and performing computer music.The combination of software and mechanics provides unique opportunity and limitations for developers,composers and performers.Robotic musicians greatly differ from the pure software based computer music applications.
 In order to design and built a musical robot,one must obtain a myriad of crucial skills for the interdisciplinary artform including knowledge of acoustics,electrical engineering,computer science,mechanical engineering and machining(how to use a mill,lathe and weilding equipment).
 
-## Information source
+## Information source :
 1.  Robot trumpet
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/6f/Toyota_Robot_at_Toyota_Kaikan_f.jpg)
@@ -70,7 +70,7 @@ https://youtu.be/6fctULDctuA
 The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
 
 
-## DIY projects
+## DIY projects :
 
 1. Robotic drum
 
@@ -105,7 +105,7 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 |5.|Stepper motor driver ULN2003|To drive high current loads using digital logic circuits like Arduino|https://www.theengineeringprojects.com/|
 |6.|Circuit board|Base plate insulating material separated from the conductive copper foil surface layer|https://www.techopedia.com/|
 
-## What direct solutions are available for the need statements given for you? List solutions with images and brief description with proper citation.
+## What direct solutions are available for the need statements given for you? List solutions with images and brief description with proper citation:
 
 ![](https://i2-prod.mirror.co.uk/incoming/article7303161.ece/ALTERNATES/s1200/Musically-gifted-robot-plays-Stevie-Wonders-I-Just-Called-To-Say-I-Love-You-on-the-piano.jpg)
 
@@ -124,19 +124,7 @@ This concept was first tested using a simple prototype shown in fig 2.1 with thr
 * Other basic laboratory resources like Breadboard,soldering kit and basic tool kit 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-## Observe in local market, online market, and various labs of the college and in and around your locality to find out   relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+## Observe in local market, online market, and various labs of the college and in and around your locality to find out   relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images:
 
 Local market places :
 
@@ -150,7 +138,7 @@ Online market places:
 1. .https://www.amazon.in/Enterprises-Musical-Robot-Lighting-Multi/dp/B074CK2NKX
 1. https://www.flipkart.com/radhe-musical-robot/p/itmffs6augxhwnyz?pid=MTYF2HXX5ZMS2RTT&lid=LSTMTYF2HXX5ZMS2RTTK2J6J3&marketplace=FLIPKART&srno=b_1_32&otracker=browse&fm=organic&iid=c38644c6-c1ff-4ba8-91b3-be1802c38f6f.MTYF2HXX5ZMS2RTT.SEARCH
 
-## Calculate cost estimation.
+## Calculate cost estimation:
 
 |sl.no|Parts|Cost|
 |-----|-----|----|
@@ -161,7 +149,7 @@ Online market places:
 |5.|Other components|400|
 |Total|1965|
  
-## Journals and books(References)
+## Journals and books(References):
 
  Article name:Musical robots and interactive multimodel system 
 (Author:jorge solis,Publication:25 july 2011)
