@@ -50,5 +50,10 @@ As per the clients need robot musician is to be prepared that is able to enterta
 1. place where the robot wil be placed
 ## Problem defination version 1.2
 As per the client needs a robot musician is to be made that is compact,weight less than 15kg the machine should meet the budget of 5000/- the machine can be mobile and can be placed outdoor\indoor to entertain audience.
+## functions:
+1. mobility of the machine.
+1. duration of the instrument to be played.
+1. notifications given by the machine.
+1. built-in sensors to start performing.
 ## Establishing the functions
 As per the clients need a robot musician is to be prepared which can be mobile,can give notifications regarding power down etc.It might also contain a built in sensors to start performing .The robot should play the instrument for atleast 5hours continously.
