@@ -4,7 +4,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 ###  Clients:Machine owner
 |sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
-|1.| which instrument you want the robot to play?|drum|objective|
+|1.| which instruments you want the robot to play?|snare drum and cymbal|objective|
 |2. |what is your budget ?|Not more than rs.5000|constraint|
 |3. |what should be the size of the robot?|1x1x1(in feet)|constraint|
 |4. |what should be the mode of power?|electricity\battery|objective|
@@ -18,6 +18,7 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |12.|do you require any indication while shifting from one beat to another?|yes,it should give sound\light indication|function|
 |13.|should the drum be fixed to the robot?|detachable|objective|
 |14.|machine should be ready by?| 2 months|constraint|
+
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
