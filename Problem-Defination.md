@@ -48,30 +48,30 @@ for an upcoming event in KLETECH there is need for robot which can play musical 
 |switch tunes swiftly|02|00|***|00|02|
 |safety|00|01|00|***|01|
  ## Rank the objectives in order of decreasing value of importance and list it
-1. robot should entertain the crowd with pleasant music.
-2. robot should be able to switch between the tunes swiftly.
-3. robot should be safe to use.
+1. Robot should entertain the crowd with pleasant music.
+2. Robot should be able to switch between the tunes swiftly.
+3. Robot should be safe to use.
 
 4.drum can be detachable.
 ## Problem defination version 1.1
 As per the clients need,a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.
 ## 1.2 Identify contraints
-1. budget for construction of robot musician should be less than 5000\-
-2. the dimensions of the robot should roughly be 1x1x1 feet
-3. weight of the robot shoudn't exceed 5 kgs
-4. robot wil be placed outdoor\indoor based on situations.
+1. Budget for construction of robot musician should be less than 5000\-
+2. The dimensions of the robot should roughly be 1x1x1 feet
+3. Weight of the robot shoudn't exceed 5 kgs
+4. Robot wil be placed outdoor\indoor based on situations.
 
 5.duration of the instrument to be played in a single stretch is 2 hours minimum.
 
 ## Problem defination version 1.2
 As per the client needs a robot musician is to be prepared that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.the budget of robot shouldn't exceed 5000\-,the robot should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kgs,robot can be place outdoor or indoor based on the situations,the robot should be constructed in such a way that its able to play the instrument for minimum 2 hours in a single stretch .
 ## Functions:
-1. mobility of the machine.
-2. drum to be played(snare drum).
-3. beats must be played as instructed by the user.
-4. it should give sound \light indication while shifting from one beat to another.
-5.splash cymbal is used.
-6.the robot should be able to play snare drum  and cymbal together and separately.
-7.the speed of the instruments could be controlled by the user.
+1. Mobility of the machine.
+2. Drum to be played(snare drum).
+3. Beats must be played as instructed by the user.
+4. It should give sound \light indication while shifting from one beat to another.
+5. Splash cymbal is used.
+6. The robot should be able to play snare drum  and cymbal together and separately.
+7. The speed of the instruments could be controlled by the user.
 ## Problem defination version 1.3:
 As per the clients need a robot musician is to be prepared  that is able to entertain large crowd with pleasant music ,can switch between the tunes swiftly.It should be safe to use by all age gaps.the budget of robot shouldn't exceed 5000\-,the robot should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kgs,robot can be place outdoor or indoor based on the situations,the robot should be constructed in such a way that its able to play the instrument for minimum 2 hours in a single stretch .it should be mobile,plays(bass drum\high tom),plays the beat instructed by user,gives sound \light indication while shifting from one beat to another
