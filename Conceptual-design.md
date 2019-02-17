@@ -19,7 +19,7 @@
 2. The machine should have more then one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
 
-![](https://github.com/O-Division-2018-2019/Team-3/issues/new)
+
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
