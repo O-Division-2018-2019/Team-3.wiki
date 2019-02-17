@@ -15,3 +15,12 @@
 1. The machine should have a light to indicate whether the machine is on or off-indication.
 2. The machine should have more then one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
+
+### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
+|sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|--------|------|------|------|------|
+|1.|Indication|LED bulb|Incandescent bulb|halogen bulb|-|
+|2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
+|3.|Speed of beats|BLDC motor|Servo motor|Stepper motor|-|
+
+
