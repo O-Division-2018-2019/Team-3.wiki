@@ -11,7 +11,7 @@
 |2.|Providing music|Sound|
 |3.|Programming the musical notes|Mechanical work|
 
-### Black box model
+### Black box model:
 
 ![](https://user-images.githubusercontent.com/47130813/52916602-a656ba00-3307-11e9-8dbf-3e69a33b3e13.png)
 
@@ -20,6 +20,7 @@
 1. The machine should have a light to indicate whether the machine is on or off-indication.
 2. The machine should have more then one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
+
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
