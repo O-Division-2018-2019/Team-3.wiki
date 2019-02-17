@@ -10,3 +10,8 @@
 |1.|Power supply(Energy)|Sound energy,mechanical energy|
 |2.|Providing music|Sound|
 |3.|Programming the musical notes|Mechanical work|
+
+### Task 2.3:The functions of the system:
+1. The machine should have a light to indicate whether the machine is on or off-indication.
+2. The machine should have more then one beat-playing beats.
+3. The machine can change the speed of beats-speed changing.
