@@ -18,6 +18,8 @@
 2. The machine should have more then one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
 
+### Functional tree:
+
 ![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
