@@ -12,7 +12,6 @@
 |3.|Programming the musical notes|Mechanical work|
 
 ### Black box model:
-
 ![](https://user-images.githubusercontent.com/47130813/52916602-a656ba00-3307-11e9-8dbf-3e69a33b3e13.png)
 ### Task 2.3:The functions of the system:
 1. The machine should have a light to indicate whether the machine is on or off-indication.
