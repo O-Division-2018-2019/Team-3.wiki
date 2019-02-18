@@ -22,6 +22,8 @@
 
 ![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
 
+ ## u
+
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
