@@ -42,7 +42,7 @@
 |user action|machine response|
 |-----------|----------------|
 |sends tune in form of signal|identifies the signal to be played|
-|----------------------------|according to the beats in the tune ,the bot will hit the the instruments with drumsticks |
+|                             |according to the beats in the tune ,the bot will hit the the instruments with drumsticks |
 |                            |melodious tunes is produced|
 
 
