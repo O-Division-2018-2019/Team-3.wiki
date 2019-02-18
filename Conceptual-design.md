@@ -22,10 +22,12 @@
 
 ![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
 
-  ### Table Of User And System Interaction:
+# Table Of User And System Interaction:
 ## 1.connecting to a power supply
 |user action|machine response|
 |-----------|---------------|
+|connecting a power source|Device gets started.|
+|                         |A light glows indicating that the device has started|
 
 
 
