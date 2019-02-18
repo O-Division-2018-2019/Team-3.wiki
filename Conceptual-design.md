@@ -23,12 +23,27 @@
 ![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
 
 # Table Of User And System Interaction:
-## 1.connecting to a power supply
+## 1.Turning on the system
 |user action|machine response|
 |-----------|---------------|
 |connecting a power source|Device gets started.|
 |                         |A light glows indicating that the device has started|
-
+## 2.operation of the system
+|user action |machine response|
+|------------|----------------|
+|connecting the bot with the input source|establishes a connection |
+|                                         |gets ready to take and follow the command|
+## 3.setting of tune
+|user action|machine response|
+|-----------|----------------|
+|entering the codes of the tunes|receives the signal|
+|                               |process and validate the signal|
+## 4.playing the instrument
+|user action|machine response|
+|-----------|----------------|
+|sends tune in form of signal|identifies the signal to be played|
+|----------------------------|according to the beats in the tune ,the bot will hit the the instruments with drumsticks |
+|                            |melodious tunes is produced|
 
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
