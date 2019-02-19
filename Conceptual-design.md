@@ -20,7 +20,7 @@
 4. Drumsticks are used to hit the instruments-movement of drumsticks
 ### Functional tree:
 
-![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
+![](https://user-images.githubusercontent.com/47130955/52988869-fed0a900-3426-11e9-8037-c08ee02f0d33.png)
 
 # Table Of User And System Interaction:
 ## 1.Turning on the system
