@@ -12,10 +12,12 @@
 |3.|Data(user input)|light indication|
 
 ### Black box model:
-![](https://user-images.githubusercontent.com/47130813/52916602-a656ba00-3307-11e9-8dbf-3e69a33b3e13.png)
+
+![](https://user-images.githubusercontent.com/47130955/52991786-398d0e00-3434-11e9-9121-3ade7c702003.png)
+
 ### Task 2.3:The functions of the system:
 1. The machine should have a light to indicate whether the machine is on or off-indication.
-2. The machine should have more then one beat-playing beats.
+2. The machine should have more than one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
 4. Drumsticks are used to hit the instruments-movement of drumsticks
 ### Functional tree:
