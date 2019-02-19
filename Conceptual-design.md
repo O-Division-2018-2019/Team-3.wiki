@@ -7,9 +7,9 @@
 
 |sl.no|Inputs|Outputs| 
 |-----|------|-------|
-|1.|Power supply(Energy)|Sound energy,mechanical energy|
-|2.|Providing music|Sound|
-|3.|Programming the musical notes|Mechanical work|
+|1.|Energy (electrical energy)|Sound energy|
+|2.|Material(No material)|No material|
+|3.|Data(user input)|light indication|
 
 ### Black box model:
 ![](https://user-images.githubusercontent.com/47130813/52916602-a656ba00-3307-11e9-8dbf-3e69a33b3e13.png)
