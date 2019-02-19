@@ -23,4 +23,4 @@
 |- score||0|0|-1|-1|
 |Total score||26|0|15|27|
 
-### the best concept selected is design idea 3
+### The best concept selected is design idea 3
