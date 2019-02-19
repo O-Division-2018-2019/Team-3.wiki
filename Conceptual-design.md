@@ -45,6 +45,10 @@
 |                             |according to the beats in the tune ,the bot will hit the the instruments with drumsticks |
 |                            |melodious tunes is produced|
 
+### Glass box representation:
+
+![](https://user-images.githubusercontent.com/47130955/52987714-502a6980-3422-11e9-9033-b47b82b67ef9.png)
+
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
