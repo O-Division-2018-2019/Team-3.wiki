@@ -17,7 +17,7 @@
 1. The machine should have a light to indicate whether the machine is on or off-indication.
 2. The machine should have more then one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
-
+4. Drumsticks are used to hit the instruments-movement of drumsticks
 ### Functional tree:
 
 ![](https://user-images.githubusercontent.com/47130813/52916760-9fc94200-3309-11e9-9049-3e4d8c906e78.png)
@@ -56,5 +56,5 @@
 |1.|Indication|LED bulb|Incandescent bulb|halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
 |3.|Speed of beats|BLDC motor|Servo motor|Stepper motor|-|
-
+|4.|Movement of drumsticks|CAM mechanism|Spring and String|Coded servo motor|electromagnetic induction| 
 
