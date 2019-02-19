@@ -18,7 +18,7 @@
 1. The machine should have a light to indicate whether the machine is on or off-indication.
 2. The machine should have more than one beat-playing beats.
 3. The machine can change the speed of beats-speed changing.
-4. Drumsticks are used to hit the instruments-movement of drumsticks
+4. Drumsticks are used to hit the instruments-hitting of drumsticks
 ### Functional tree:
 
 ![](https://user-images.githubusercontent.com/47130955/52988869-fed0a900-3426-11e9-8037-c08ee02f0d33.png)
