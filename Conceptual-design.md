@@ -26,24 +26,24 @@
 ## 1.Turning on the system
 |user action|machine response|
 |-----------|---------------|
-|connecting a power source|Device gets started.|
+|Connecting a power source|Device gets started.|
 |                         |A light glows indicating that the device has started|
-## 2.operation of the system
+## 2.Operation of the system
 |user action |machine response|
 |------------|----------------|
-|connecting the bot with the input source|establishes a connection |
-|                                         |gets ready to take and follow the command|
+|Connecting the bot with the input source|Establishes a connection |
+|                                         |Gets ready to take and follow the command|
 ## 3.setting of tune
 |user action|machine response|
 |-----------|----------------|
-|entering the codes of the tunes|receives the signal|
-|                               |process and validate the signal|
+|Entering the codes of the tunes|Receives the signal|
+|                               |Process and validate the signal|
 ## 4.playing the instrument
-|user action|machine response|
+|User action|Machine response|
 |-----------|----------------|
-|sends tune in form of signal|identifies the signal to be played|
-|                             |according to the beats in the tune ,the bot will hit the the instruments with drumsticks |
-|                            |melodious tunes is produced|
+|Sends tune in form of signal|Identifies the signal to be played|
+|                             |According to the beats in the tune ,the bot will hit the the instruments with drumsticks |
+|                            |Melodious tunes is produced|
 
 ### Glass box representation:
 
@@ -53,8 +53,8 @@
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|Indication|LED bulb|Incandescent bulb|halogen bulb|-|
+|1.|Indication|LED bulb|Incandescent bulb|Halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
 |3.|Speed of beats|BLDC motor|Servo motor|Stepper motor|-|
-|4.|Movement of drumsticks|CAM mechanism|Spring and String|Coded servo motor|electromagnetic induction| 
+|4.|Movement of drumsticks|CAM mechanism|Spring and String|Coded servo motor|Electromagnetic induction| 
 
