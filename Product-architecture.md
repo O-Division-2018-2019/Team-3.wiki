@@ -9,7 +9,7 @@
 |----------|---------|
 |Easy to use|10|
 |Entertainment|9|
-|shift the tune swiftly|8|
+|Shift the tune swiftly|8|
 |Detachable|7|
 
 ### PUGH Chart
