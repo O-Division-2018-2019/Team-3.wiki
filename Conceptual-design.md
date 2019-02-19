@@ -1,7 +1,7 @@
 
 ## Problem definition
 ### Task 2.1:For the choosen need statement the problem definition is:
-"To design a machine that is able to entertain the people with pleasent music,can switch between tunes swiftly. It should be safe to use by all age gaps. The budget of machine should not exceed Rs 5000/-.The machine should have dimensions of 1*1*1 ft.The machine should not exceed 5 Kg .The machine should be constructed in such a way that it is able to play the instrument for minimum 1 hr in single stretch. Play the beat as instructed by the user,gives light indication while swifting from one beat to another."
+"To design a machine that is able to entertain the people with pleasent music,can switch between tunes swiftly. It should be safe to use by all age gaps. The budget of machine should not exceed Rs 5000/-.The machine should have dimensions of 1*1*1 ft.The machine should not exceed 5 Kg .The machine should be constructed in such a way that it is able to play the instrument for minimum 1 hr in single stretch. Play the beat as instructed by the user,gives light indication while shifting from one beat to another and also indicates on and off of the system ."
 
 ### Task 2.2:List the inputs,outputs of the system and represent the black box model:
 
