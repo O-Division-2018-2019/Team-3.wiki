@@ -37,4 +37,6 @@
 | |Detachable|Datum|-|
 |3.|Easy to use|0|The mechanism of the machine is slightly complicated which would be difficult to operate|
 | |Entertainment|+|Provides the melodious music required by the user|
-| |Swift the tune swiftly|-|There could be gaps while switchiing from one beat to another
+| |Swift the tune swiftly|-|There could be gaps while switchiing from one beat to another|
+| |Detachable|+|The system components could be easily detached and attached as well|
+|4. |Easy to use|+|The
