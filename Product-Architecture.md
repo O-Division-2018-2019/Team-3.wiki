@@ -84,5 +84,11 @@
 | |Data|NO|NO|YES|
 | |Spatial|NO|YES|NO| 
 
+### Explanation :
+1. There is no transfer of materials from all the units.
+1. Electrical energy transferred through all the sub-systems.
+1. There is transfer of data from the validating to the executing unit to perform the user inputs.
+1. The validating unit and operating unit are in the same system.
+
 
   
