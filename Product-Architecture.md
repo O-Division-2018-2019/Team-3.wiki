@@ -49,4 +49,40 @@
 |1. |Activating unit|
 |2.|Operating unit|
 |3.|Validating unit|
-|4.|Executing unit|    
+|4.|Executing unit|  
+
+## Interaction details between sub-systems :
+|Activating Unit| |Operating Unit|Validating Unit|Executing Unit|
+|---------------|-|--------------|---------------|--------------|
+| |Material|NO|NO|NO|
+| |Energy|YES|YES|YES|
+| |Data|NO|NO|YES|
+| |Spatial|NO|NO|NO|
+
+###  Explanation :
+1. There is no transfer of a material through all the sub systems.
+1. There is transfer of electrical energy through all to sub system perform all the operations.
+1. There is no connection between activation unit to the other to units.
+
+|Operating Unit| |Activating unit|Validating Unit|Executing Unit|
+|--------------|-|---------------|---------------|--------------|
+| |Material|NO|NO|NO|
+| |Energy|YES|YES|YES|
+| |Data|NO|YES|YES|
+| |Spatial|NO|YES|NO|
+
+### Explanation :
+1. There is no transfer of materials from all the units.
+1. Electrical energy is transferred through all the sub-units.
+1. There is transfer of a data (user input) to the operating and validating unit.
+1. The operating and validating units are in the same system.
+
+|Validating Unit| |Activating Unit|Operating Unit|Executing Unit|
+|---------------|-|---------------|--------------|--------------|
+| |Material|NO|NO|NO|
+| |Energy|YES|YES|YES|
+| |Data|NO|NO|YES|
+| |Spatial|NO|YES|NO| 
+
+
+  
