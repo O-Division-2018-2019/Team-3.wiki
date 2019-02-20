@@ -39,4 +39,7 @@
 | |Entertainment|+|Provides the melodious music required by the user|
 | |Swift the tune swiftly|-|There could be gaps while switchiing from one beat to another|
 | |Detachable|+|The system components could be easily detached and attached as well|
-|4. |Easy to use|+|The
+|4. |Easy to use|+|The machine is designed such that it could easily operated by all age groups because of its simple design and mechanism|
+| |Entertainment|++|The machine provides melodious tunes by hitting the drum and cymbal|
+| |Shift the tunes swiftly|0|The switching of the beats have a time gap|
+| |Detachable|The components are screw fitted and are non detachable|
