@@ -90,5 +90,17 @@
 1. There is transfer of data from the validating to the executing unit to perform the user inputs.
 1. The validating unit and operating unit are in the same system.
 
+|Executing Unit| |Activating Unit|Operating unit|Validating unit|
+|--------------|-|---------------|--------------|---------------|
+| |Material|NO|NO|NO|
+| |Energy|YES|YES|YES|
+| |Data|NO|NO|NO|
+| |Spatial|NO|NO|NO|
+
+### Explanation :
+1. There is no material transfer between the units and electrical energy flows throughout the system.
+1. There is no data transfer between the sub-systems.
+1. There is no spatial interaction between the executing unit and the other three units.
+
 
   
