@@ -31,7 +31,9 @@
 | |Entertainment|++|The machine produces melodious tunes and could satisfy the purpose|
 | |Shift the tune swiftly|+|The beats are changed without any time gap|
 | |Detachable|0|The components are non detachable|
-|1. |Easy to use|Datum|-|
+|2. |Easy to use|Datum|-|
 | |Entertainmet|Datum|-|
 | |Shift the tune swiftly|Datum|-|
 | |Detachable|Datum|-|
+|3.|Easy to use|0|The mechanism of the machine is slightly complicated which would be difficult to operate|
+| |Entertainment|+|Provides the melodious music required 
