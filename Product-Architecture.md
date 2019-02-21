@@ -43,6 +43,9 @@
 | |Entertainment|++|The machine provides melodious tunes by hitting the drum and cymbal|
 | |Shift the tunes swiftly|0|The switching of the beats have a time gap|
 | |Detachable|-|The components are screw fitted and are non detachable|
+
+
+
 ## Identified sub system list:
 |Sl.no.|Sub system name|
 |---|---|
