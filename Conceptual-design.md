@@ -15,10 +15,10 @@
 
 ![](https://user-images.githubusercontent.com/47130955/52991786-398d0e00-3434-11e9-9121-3ade7c702003.png)
 ### Task 2.3:The functions of the system:
-1. The machine should have a light to indicate whether the machine is on or off-indication.
-2. The machine should play more than one beat-playing beats.
-3. The machine can change the speed of beats-speed changing.
-4. Drumsticks are used to hit the instruments-hitting of drumsticks
+1. The machine should have a light to indicate whether the machine is on or off-**indication**.
+2. The machine should play more than one beat-**playing beat**.
+3. controlling hitting speed-**speed control**.
+4. Hitting of drum and cymbal-**hitting of sticks**
 ### Functional tree:
 
 ![](https://user-images.githubusercontent.com/47130955/52988869-fed0a900-3426-11e9-8037-c08ee02f0d33.png)
@@ -56,6 +56,6 @@
 |-----|--------|------|------|------|------|
 |1.|Indication|LED bulb|Incandescent bulb|Halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
-|3.|Speed of beats|BLDC motor|Servo motor|Stepper motor|-|
+|3.||BLDC motor|Servo motor|Stepper motor|-|
 |4.|Movement of drumsticks|CAM mechanism|Spring and String|Coded servo motor|Electromagnetic induction| 
 
