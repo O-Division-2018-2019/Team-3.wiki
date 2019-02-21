@@ -56,6 +56,6 @@
 |-----|--------|------|------|------|------|
 |1.|Indication|LED bulb| miniature light |Halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
-|3.||BLDC motor|Servo motor|Stepper motor|-|
-|4.|Movement of drumsticks|CAM mechanism|Spring and String|Coded servo motor|Electromagnetic induction| 
+|3.|controlled speed|app|system(a or i keys)|-|-|
+|4.|hitting of sticks|CAM mechanism|Spring and String|Coded servo motor|Electromagnetic induction| 
 
