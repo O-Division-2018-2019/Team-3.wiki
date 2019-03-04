@@ -46,7 +46,7 @@
 
 ### Clustering of subsystems:
 
-![](![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png))
+![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png)
 
 
 ## Identified sub system list:
