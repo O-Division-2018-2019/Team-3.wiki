@@ -22,7 +22,7 @@
 ### Functional tree:
 
 
-![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png)
+
 
 # Table Of User And System Interaction:
 ## 1.Turning on the system
