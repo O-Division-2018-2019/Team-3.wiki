@@ -12,6 +12,8 @@
 |Shift the tune swiftly|8|
 |Detachable|7|
 
+![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png)
+
 ### PUGH Chart
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
