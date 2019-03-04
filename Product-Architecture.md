@@ -12,8 +12,6 @@
 |Shift the tune swiftly|8|
 |Detachable|7|
 
-![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png)
-
 ### PUGH Chart
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -45,6 +43,8 @@
 | |Entertainment|++|The machine provides melodious tunes by hitting the drum and cymbal|
 | |Shift the tunes swiftly|0|The switching of the beats have a time gap|
 | |Detachable|-|The components are screw fitted and are non detachable|
+
+![](![](https://user-images.githubusercontent.com/47130813/53741550-aedcf200-3ebc-11e9-9021-e097bc91d2ee.png))
 
 
 
