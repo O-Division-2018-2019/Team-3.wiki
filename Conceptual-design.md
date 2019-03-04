@@ -21,7 +21,7 @@
 4. Hitting of drum and cymbal-**hitting of sticks**
 ### Functional tree:
 
-
+![](https://user-images.githubusercontent.com/47130813/53742862-a0440a00-3ebf-11e9-9800-fec62eee010a.png)
 
 
 # Table Of User And System Interaction:
