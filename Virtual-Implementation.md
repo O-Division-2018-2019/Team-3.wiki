@@ -13,3 +13,8 @@
 
 
 ![](https://user-images.githubusercontent.com/47130813/54300198-61f6cb00-45e2-11e9-953e-48f86acb6eda.png)
+
+
+## Circuit Diagram
+
+![](https://user-images.githubusercontent.com/47130813/54300324-a71afd00-45e2-11e9-9933-edfceb5a9bfa.png)
