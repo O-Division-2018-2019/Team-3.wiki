@@ -57,8 +57,8 @@
 |3.|Executing unit|  
 
 ## Interaction details between sub-systems :
-|Activating Unit| |Operating Unit|Validating Unit|Executing Unit|
-|---------------|-|--------------|---------------|--------------|
+|Activating Unit| |Operating Unit|Executing Unit|
+|---------------|-|--------------|--------------|
 | |Material|NO|NO|NO|
 | |Energy|YES|YES|YES|
 | |Data|NO|NO|YES|
