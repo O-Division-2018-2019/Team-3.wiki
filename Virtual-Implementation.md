@@ -22,7 +22,7 @@
 
 ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/e74eea5d1f024c50beaa0a253e5b3737/large.png)
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIZx2sBtsy6sLMuyUtUqKdw3ofKb8dKuiwsIyCORzBPL1WKRSB)
+
 
 
 ## Circuit Diagram
