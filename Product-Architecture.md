@@ -69,8 +69,8 @@
 1. There is transfer of electrical energy through all to sub system perform all the operations.
 1. There is no connection between activation unit to the other to units.
 
-|Operating Unit| |Activating unit|Validating Unit|Executing Unit|
-|--------------|-|---------------|---------------|--------------|
+|Operating Unit|Activating unit|Validating Unit|Executing Unit|
+|--------------|---------------|---------------|--------------|
 | |Material|NO|NO|NO|
 | |Energy|YES|YES|YES|
 | |Data|NO|YES|YES|
