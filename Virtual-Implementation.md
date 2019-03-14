@@ -28,3 +28,7 @@
 ## Circuit Diagram
 
 ![](https://user-images.githubusercontent.com/47130813/54300324-a71afd00-45e2-11e9-9933-edfceb5a9bfa.png)
+
+## Flow chart
+![](![Screenshot (1)](https://user-images.githubusercontent.com/47130767/54331466-28ed4380-4640-11e9-8da5-5fd737790e8c.png))
+Activating system
