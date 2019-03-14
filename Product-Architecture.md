@@ -54,8 +54,7 @@
 |---|---|
 |1. |Activating unit|
 |2.|Operating unit|
-|3.|Validating unit|
-|4.|Executing unit|  
+|3.|Executing unit|  
 
 ## Interaction details between sub-systems :
 |Activating Unit| |Operating Unit|Validating Unit|Executing Unit|
