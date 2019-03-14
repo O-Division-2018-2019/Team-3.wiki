@@ -31,5 +31,6 @@
 
 ## Flow chart
 ![](![Screenshot (1)](https://user-images.githubusercontent.com/47130767/54331466-28ed4380-4640-11e9-8da5-5fd737790e8c.png))
-Activating system
+# Activating system
 ![](![Screenshot (2)](https://user-images.githubusercontent.com/47130767/54331651-e415dc80-4640-11e9-83e3-09e62d750393.png))
+# Operating system
