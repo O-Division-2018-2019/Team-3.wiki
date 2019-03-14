@@ -34,3 +34,4 @@
 # Activating system
 ![](![Screenshot (2)](https://user-images.githubusercontent.com/47130767/54331651-e415dc80-4640-11e9-83e3-09e62d750393.png))
 # Operating system
+![](![Screenshot (3)](https://user-images.githubusercontent.com/47130767/54331763-7c13c600-4641-11e9-9edf-6a1544cb26ae.png))
