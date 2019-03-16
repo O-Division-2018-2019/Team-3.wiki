@@ -1,7 +1,7 @@
 ## 3D Model
 ### Executing system :
 
-![](https://user-images.githubusercontent.com/47130813/54299631-5060f380-45e1-11e9-93f1-aec0b4164af1.jpg)
+![](https://user-images.githubusercontent.com/47130813/54471032-4e14ba00-47d8-11e9-8d3f-9e6a9055361c.png)
 
 
 ![](https://user-images.githubusercontent.com/47130813/54300105-34aa1d00-45e2-11e9-9c35-8b90b3e8e1e9.jpg)
