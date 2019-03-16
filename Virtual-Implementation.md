@@ -21,3 +21,7 @@
 ![](https://user-images.githubusercontent.com/47130813/54471211-8cf83f00-47db-11e9-96f7-65da71ba8a37.png)
 
 ## Executing system
+
+### Flow chart
+
+![](https://user-images.githubusercontent.com/47130813/54471252-0728c380-47dc-11e9-9b06-e5d70f2a653f.png)
