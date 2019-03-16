@@ -15,3 +15,7 @@
 ### Circuit diagram
 
 ![](https://user-images.githubusercontent.com/47130813/54471185-165b4180-47db-11e9-8ae3-99bd59b06147.png)
+
+### Flow chart
+
+![](https://user-images.githubusercontent.com/47130813/54471211-8cf83f00-47db-11e9-96f7-65da71ba8a37.png)
