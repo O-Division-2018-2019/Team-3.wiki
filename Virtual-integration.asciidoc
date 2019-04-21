@@ -1,4 +1,5 @@
 ## Assembly of entire sub system
+file:///C:/Users/user/Desktop/IMG-20190325-WA0005.jpg
 
 ## Flow chart of entire system
 
