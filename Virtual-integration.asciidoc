@@ -1,4 +1,4 @@
-# Assembly of entire sub system
+## Assembly of entire sub system
 
-# Flow chart of entire system
+## Flow chart of entire system
 
