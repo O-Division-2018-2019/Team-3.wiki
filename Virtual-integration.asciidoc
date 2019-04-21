@@ -1,5 +1,6 @@
 ## Assembly of entire sub system
-file:///C:/Users/user/Desktop/IMG-20190325-WA0005.jpg
+![IMG-20190325-WA0005](https://user-images.githubusercontent.com/47130924/56471229-ac832700-646d-11e9-8893-20b009f1a17d.jpg)
+
 
 ## Flow chart of entire system
 
