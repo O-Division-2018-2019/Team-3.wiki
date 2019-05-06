@@ -70,7 +70,7 @@
 1. There is no connection between activation unit to the other to units.
 
 |Operating Unit|Activating unit|Executing Unit|
-|--------------|---------------|---------------|--------------|
+|--------------|---------------|---------------|
 | |Material|NO|NO|
 | |Energy|YES|YES|
 | |Data|NO|YES|
