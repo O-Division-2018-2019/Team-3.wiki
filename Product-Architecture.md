@@ -1,7 +1,7 @@
 ###  Below are the identified and prioritised objectives
 1. Easy to use
 2. Entertainment
-3. shift the tune swiftly
+3. efficiency
 4. Detachable 
 
 ### Assign Weightage for stated Objectives:
@@ -9,7 +9,7 @@
 |----------|---------|
 |Easy to use|10|
 |Entertainment|9|
-|Shift the tune swiftly|8|
+|efficiency|8|
 |Detachable|7|
 
 ### PUGH Chart
@@ -17,32 +17,32 @@
 |----------|---------|-------------|-------------|-------------|-------------|
 |Easy to use|10|0|Datum|0|+|
 |Entertainment|9|++|Datum|+|++|
-|Shift the tube swiftly|8|+|Datum|-|0|
-|Detachable|7|0|Datum|+|-|
-|+ score||26|0|16|28|
-|- score||0|0|-1|-1|
-|Total score||26|0|15|27|
+|efficiency|8|+|Datum|-|++|
+|Detachable|7|0|Datum|+|+|
+|+ score||26|0|16|51|
+|- score||0|0|-1|0|
+|Total score||26|0|15|51|
 
 ### The best concept selected is design idea 4
 # Justification:
 |Design idea no.|Objective|score given|Justification|
 |---|---|----|---|
 |1.  |Easy to use|0|The machine might be complicated to use for younger and older age groups|
-| |Entertainment|++|The machine produces melodious tunes and could satisfy the purpose|
-| |Shift the tune swiftly|+|The beats are changed without any time gap|
-| |Detachable|0|The components are non detachable|
+| |Entertainment|++|The machine produces beats and could satisfy the purpose|
+| |efficiency|+|The beats are played clearly |
+| |Detachable|0|The components are not detachable|
 |2. |Easy to use|Datum|-|
 | |Entertainmet|Datum|-|
-| |Shift the tune swiftly|Datum|-|
+| |efficiency|Datum|-|
 | |Detachable|Datum|-|
 |3.|Easy to use|0|The mechanism of the machine is slightly complicated which would be difficult to operate|
-| |Entertainment|+|Provides the melodious music required by the user|
-| |Swift the tune swiftly|-|There could be gaps while switchiing from one beat to another|
+| |Entertainment|+|Produces beats as coded|
+| |efficiency|-|there could be no clearity in the beats|
 | |Detachable|+|The system components could be easily detached and attached as well|
 |4. |Easy to use|+|The machine is designed such that it could easily operated by all age groups because of its simple design and mechanism|
-| |Entertainment|++|The machine provides melodious tunes by hitting the drum and cymbal|
-| |Shift the tunes swiftly|0|The switching of the beats have a time gap|
-| |Detachable|-|The components are screw fitted and are non detachable|
+| |Entertainment|++|The machine produces beats by hitting the drum and cymbal|
+| |efficiency|++|The beats produced are clear and produces complete iterations entered|
+| |Detachable|+|The components are screw fitted but are detachable and attachable|
 
 ### Clustering of subsystems:
 
