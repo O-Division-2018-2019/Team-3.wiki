@@ -10,7 +10,7 @@
 
 ## **bill of material of sprint 1**
 |sl.no|part name|material with which part is made up of|description about part|quantity required|cost(in rupees)|
-|-----|---------|--------------------------------------|----------------------|---------|
+|-----|---------|--------------------------------------|----------------------|---------|----|
 |1.|foam sides|foam sheet|30cmx15cm|2|-|
 |2.|wooden base and shelf|wood|30cmx60cm,15cmx15cm|2|-|
 |3.|micro controller with cables|arduino mega|AT2560|1|930|
@@ -32,18 +32,11 @@
 
 
 
-### Circuit diagram
-![](https://user-images.githubusercontent.com/47130813/54471444-034a7080-47df-11e9-86b9-d91fd27a25dd.png)
 
 ### Flowchart
 
 ![](https://user-images.githubusercontent.com/47130813/54471158-8ae1b080-47da-11e9-917b-d232c6245ecb.png)
 
-### Bill of materials
-
-
-
-## Operating system
 
 ### Circuit diagram
 
