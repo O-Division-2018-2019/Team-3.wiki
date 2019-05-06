@@ -1,6 +1,6 @@
-## Activating system
-### 3D model
 
+### 3D model
+# sprint 1
 ### Circuit diagram
 ![](https://user-images.githubusercontent.com/47130813/54471444-034a7080-47df-11e9-86b9-d91fd27a25dd.png)
 
