@@ -1,7 +1,7 @@
 
 ## Problem definition
 ### Task 2.1:For the choosen need statement the problem definition is:
-"Design a machine that is able to entertain the people with pleasent music,can switch between tunes swiftly. It should be safe to use by all age gaps. The budget of machine should not exceed Rs 5000/-.The machine should have dimensions of 1X1X1 ft.The machine weight should not exceed 5 Kg .The machine should be constructed in such a way that it is able to play the instrument for minimum 1 hr in single stretch. Play the beat as instructed by the user,gives light indication while shifting from one beat to another and also indicates on and off of the system ."
+"Design a machine that is able to entertain the people with its beats,can give light indication for on\off state of machine. It should be safe to use by all age gaps. The budget of machine should not exceed Rs 5000/-.The machine should have dimensions of 1X1X1 ft.The machine weight should not exceed 5 Kg .The machine should be constructed in such a way that it is able to play the entered number of beats in single stretch. it should be able to play both the instruments together efficiently."
 
 ### Task 2.2:List the inputs,outputs of the system and represent the black box model:
 
@@ -9,14 +9,14 @@
 |-----|------|-------|
 |1.|Energy (electrical energy)|Sound energy|
 |2.|Material(No material)|No material|
-|3.|Data(user input)|light indication|
+|3.|Data|hitting of drumsticks|
 
 ### Black box model:
 
 ![](https://user-images.githubusercontent.com/47130955/52991786-398d0e00-3434-11e9-9121-3ade7c702003.png)
 ### Task 2.3:The functions of the system:
 1. The machine should have a light to indicate whether the machine is on or off-**indication**.
-2. The machine should play more than one beat-**playing beat**.
+2. The machine should play  beat efficiently-**playing beat**.
 3. controlling hitting speed-**speed control**.
 4. Hitting of drum and cymbal-**hitting of sticks**
 ### Functional tree:
@@ -44,8 +44,8 @@
 |User action|Machine response|
 |-----------|----------------|
 |Sends tune in form of signal|Identifies the signal to be played|
-|                             |According to the beats in the tune ,the bot will hit the the instruments with drumsticks |
-|                            |Melodious tunes is produced|
+|                             |According to the code ,the bot will hit the the instruments with drumsticks |
+|                            |beat is produced|
 
 ### Glass box representation:
 
@@ -58,5 +58,5 @@
 |1.|Indication|LED bulb| miniature light |Halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
 |3.|controlled speed|app|system(a or i keys)|-|-|
-|4.|hitting of sticks|CAM mechanism|Spring and String|Coded servo motor|Electromagnetic induction| 
+|4.|hitting of sticks|CAM mechanism|Spring and String|Coded servo motor|coded dc motor| 
 
