@@ -69,38 +69,25 @@
 1. There is transfer of electrical energy through all to sub system perform all the operations.
 1. There is no connection between activation unit to the other to units.
 
-|Operating Unit|Activating unit|Validating Unit|Executing Unit|
+|Operating Unit|Activating unit|Executing Unit|
 |--------------|---------------|---------------|--------------|
-| |Material|NO|NO|NO|
-| |Energy|YES|YES|YES|
-| |Data|NO|YES|YES|
-| |Spatial|NO|YES|NO|
+| |Material|NO|NO|
+| |Energy|YES|YES|
+| |Data|NO|YES|
+| |Spatial|NO|NO|
 
 ### Explanation :
 1. There is no transfer of materials from all the units.
 1. Electrical energy is transferred through all the sub-units.
-1. There is transfer of a data (user input) to the operating and validating unit.
+1. There is transfer of a data (user input) to the operating  unit.
 1. The operating and validating units are in the same system.
 
-|Validating Unit| |Activating Unit|Operating Unit|Executing Unit|
-|---------------|-|---------------|--------------|--------------|
-| |Material|NO|NO|NO|
-| |Energy|YES|YES|YES|
-| |Data|NO|NO|YES|
-| |Spatial|NO|YES|NO| 
-
-### Explanation :
-1. There is no transfer of materials from all the units.
-1. Electrical energy transferred through all the sub-systems.
-1. There is transfer of data from the validating to the executing unit to perform the user inputs.
-1. The validating unit and operating unit are in the same system.
-
-|Executing Unit| |Activating Unit|Operating unit|Validating unit|
-|--------------|-|---------------|--------------|---------------|
-| |Material|NO|NO|NO|
-| |Energy|YES|YES|YES|
-| |Data|NO|NO|NO|
-| |Spatial|NO|NO|NO|
+|Executing Unit| |Activating Unit|Operating unit|
+|--------------|-|---------------|--------------|
+| |Material|NO|NO|
+| |Energy|YES|YES|
+| |Data|NO|NO|
+| |Spatial|NO|NO|
 
 ### Explanation :
 1. There is no material transfer between the units and electrical energy flows throughout the system.
