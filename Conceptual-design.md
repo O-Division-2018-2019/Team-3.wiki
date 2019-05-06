@@ -52,11 +52,11 @@
 ![](https://user-images.githubusercontent.com/47130955/52987714-502a6980-3422-11e9-9033-b47b82b67ef9.png)
 
 
-### Task 2.4:Complete the morphological chart by exploring the other alternative means of acheiving the functions.
+### Task 2.4:Complete the morphological chart by exploring the other alternative means of achieving the functions.
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
 |1.|Indication|LED bulb| miniature light |Halogen bulb|-|
 |2.|Playing beats|DC motor|Servo motor|Stepper motor|-|
-|3.|controlled speed|app|system(a or i keys)|-|-|
+|3.|controlled speed|app|system(a or i keys)|delay operation|-|
 |4.|hitting of sticks|CAM mechanism|Spring and String|Coded servo motor|coded dc motor| 
 
