@@ -2,7 +2,7 @@
 
 ## Flow chart of entire system
 
-
+image::https://user-images.githubusercontent.com/47130767/57308785-8cf22c80-7104-11e9-9049-4187f92fe429.png[flow]
 ## Circuit Diagram
 
 
