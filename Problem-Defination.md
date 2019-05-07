@@ -53,9 +53,9 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 ## Problem definition version 1.1
 As per the clients need,a robot musician is to be prepared that is able to entertain  crowd with beats ,should be efficient.It should be safe to use by all age gaps.The instruments should be detachable.
 ## 1.2 Identify constraints
-1. Budget for construction of machine should be less than Rs. 5000\-
+1. Budget for construction of machine should be less than Rs. 2000\-
 2. The dimensions of the machine should roughly be 1x1x1 feet.
-3. Weight of the robot shouldn't exceed 5 kg.
+3. Weight of the robot should not exceed 3 kg.
 4. Robot can be placed outdoor\indoor based on climatical situations.
 5.duration of the instrument to be played is based on beats to be played.
 
