@@ -9,9 +9,9 @@ image::https://user-images.githubusercontent.com/47130767/57308785-8cf22c80-7104
 image::https://user-images.githubusercontent.com/47130767/57312879-093c3e00-710c-11e9-8c8e-0290886dd23f.png[sr]
 
 ## Bill of materials
-
+|___|___|___|___|___|___|
 |sl.no|sprint no|date| time|name of the consumable|specification and quantity|
-|-----|-----|-----|-----|-----|-----|
+|__|___|__|__|__|__|
 |1|1|23-3-19|3 pm|foam sheet |10mm 60x30 cm|
 |2|1|23-3-19|3 pm|wood|60x60cm,15x15 cm|
 |3|1|23-3-19|3 pm|l-clamp|1",6|
