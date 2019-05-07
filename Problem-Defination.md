@@ -1,15 +1,15 @@
 # Need Statement
-for an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience  
+For an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience  
  ### Designers:students of kletech
 ###  Clients:Machine owner
 |sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
 |1.| which instruments you want the robot to play?|snare drum and cymbal|objective|
-|2. |what is your budget ?|Not more than rs.5000|constraint|
+|2. |what is your budget ?|Not more than rs.2000|constraint|
 |3. |what should be the size of the robot?|1x1x1(in feet)|constraint|
 |4. |what should be the mode of power?|electricity\battery|objective|
 |5.|what should be the duration of instrument to be played in single stretch?|based on number of beats to be played|constraint|
-|6.|what should be the weight of the robot?|less than 5kg|constraint|
+|6.|what should be the weight of the robot?|less than 3kg|constraint|
 |7.|what is the purpose of construction of robot?|to entertain audience |objective|
 |8.|where will the robot be placed (outdoor\indoor)?|depends on climatic situation|constraint|
 |9.|what type of drum to be played|snare drum|function|
