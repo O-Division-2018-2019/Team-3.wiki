@@ -1,7 +1,5 @@
 ## Assembly of entire sub system
 
-
-
 ## Flow chart of entire system
 
 
