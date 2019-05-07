@@ -60,11 +60,11 @@ As per the clients need,a robot musician is to be prepared that is able to enter
 5.duration of the instrument to be played is based on beats to be played.
 
 ## Problem definition version 1.2
-As per the user needs a machine is to be prepared that is able to entertain people with beats.It should be safe to use by all age gaps.The budget of robot shouldn't exceed Rs.5000\-.The machine should roughly have dimensions of 1x1x1 feet,the weight should not exceed 5 kg,machine can be place outdoor or indoor based on the situations,the machine should be coded to play certain entered number of beats in single stretch.
+As per the user needs a machine is to be prepared that is able to entertain people with beats.It should be safe to use by all age gaps.The budget of robot is Rs.2000\-.The machine should roughly have dimensions of 1x1x1 feet,the weight should not exceed 3kg,machine can be place outdoor or indoor based on the situations,the machine should be coded to play certain entered number of beats.
 ## Functions:
 1. Drum to be played(snare drum).
 2. It should give light indication for on\off state.
 3. The machine should be able to play snare drum and cymbal together .
  
 ## Problem definition version 1.3:
-As per the user need a machine is to be prepared  that is able to entertain people with pleasant music ,can give light indication for on\off state of machine.It should be safe to use by all age gaps.The budget of machine shouldn't exceed Rs. 5000\-,the machine should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 5 kg,machine can be place outdoor or indoor based on the situations,the machine should be coded to play certain entered number of beats in single stretch.the machine should play drum and cymbal together.
+As per the user need a machine is to be prepared  that is able to entertain people with pleasant music ,can give light indication for on\off state of machine.It should be safe to use by all age gaps.The budget of machine is  Rs. 2000\-,the machine should roughly have dimensions of 1x1x1 feet,the weight shouldn't exceed 3 kg,machine can be place outdoor or indoor based on the situations,the machine should be coded to play certain entered number of beats in single stretch.the machine should play drum and cymbal together.
