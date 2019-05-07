@@ -13,6 +13,7 @@
 
 ### Black box model:
 
+![](https://user-images.githubusercontent.com/47130924/57324995-b328c400-7126-11e9-9830-0f4157de0ef0.png)
 
 ### Task 2.3:The functions of the system:
 1. The machine should have a light to indicate whether the machine is on or off-**indication**.
