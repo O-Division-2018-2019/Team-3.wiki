@@ -1,10 +1,11 @@
 
 # 3D model
 ### sprint 1
-
+![](https://user-images.githubusercontent.com/47130924/57304141-64fecb00-70fc-11e9-8880-02daddcb9393.png)
 
 
 ### sprint 2
+
 
 
 
