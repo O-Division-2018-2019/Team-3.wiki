@@ -50,7 +50,7 @@
 
 ### Glass box representation:
 
-![](https://user-images.githubusercontent.com/47130955/52987714-502a6980-3422-11e9-9033-b47b82b67ef9.png)
+![](https://user-images.githubusercontent.com/47130924/57325159-1155a700-7127-11e9-9f91-4e2974927e6e.png)
 
 
 ### Task 2.4:Complete the morphological chart by exploring the other alternative means of achieving the functions.
