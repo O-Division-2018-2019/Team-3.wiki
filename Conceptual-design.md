@@ -13,7 +13,7 @@
 
 ### Black box model:
 
-![](https://user-images.githubusercontent.com/47130955/52991786-398d0e00-3434-11e9-9121-3ade7c702003.png)
+
 ### Task 2.3:The functions of the system:
 1. The machine should have a light to indicate whether the machine is on or off-**indication**.
 2. The machine should play  beat efficiently-**playing beat**.
