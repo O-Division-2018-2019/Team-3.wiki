@@ -24,9 +24,9 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
 |----|---|---|
-|1. |Depending on budget for the robot,the cost of the machine should be around Rs.5000\-|prepare robot within 5000\-|
+|1. |Depending on budget for the robot,the cost of the machine should be around Rs.2000\-|prepare robot within 2000\-|
 |2. |Based on clients need machine should perform  on specified instruments|robot should play drum|
-|3.|Based on clients need,machine should be easily shifted from one place to another|robot weight should not exceed 5 kgs|
+|3.|Based on clients need,machine should be easily shifted from one place to another|robot weight should not exceed 3 kgs|
 |4.|Based on clients need,machine should play beats|should be able to play beats|
 
 ## Identifying clients objectives
