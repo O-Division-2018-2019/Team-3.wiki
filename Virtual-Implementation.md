@@ -38,4 +38,6 @@
 
 ![](https://user-images.githubusercontent.com/47130813/54471211-8cf83f00-47db-11e9-96f7-65da71ba8a37.png)
 
+### 3D model for sprint 2
 
+![](https://user-images.githubusercontent.com/47130924/57348050-420efe00-7172-11e9-8bf4-550de993ffae.png)
