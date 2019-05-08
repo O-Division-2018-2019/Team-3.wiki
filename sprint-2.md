@@ -4,7 +4,68 @@ DC motors are attached to arduino via connectors and the 2 2-channeled relays ar
 # **Fabrication Phase**
 The 2  2-channeled relays ,arduino,dc motors are closed inside a casing made up of foam sheet with hinge to it .all the wires and connectors are encloseed within it
 # **program**
+#define LIN1 9
+#define LIN2 8
+#define RIN1 6
+#define RIN2 7 
 
+void setup()
+{
+  Serial.begin (9600);
+  pinMode(RIN1,OUTPUT); 
+  pinMode(RIN2,OUTPUT);  
+  pinMode(LIN1,OUTPUT); 
+  pinMode(LIN2,OUTPUT); 
+  pinMode(3,OUTPUT);
+  pinMode(4,OUTPUT);
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+} 
+void loop() 
+{ 
+  int i;
+  char x=Serial.read(); 
+  if(x=='1')
+  {
+    
+    for(i=0;i<16;i++)
+    {
+    digitalWrite(RIN1,HIGH); 
+    digitalWrite(RIN2,LOW);
+    delay(150); 
+    digitalWrite(RIN1,LOW); 
+    digitalWrite(RIN2,HIGH); 
+    digitalWrite(LIN1,HIGH); 
+    digitalWrite(LIN2,LOW);
+    delay(150); 
+    digitalWrite(RIN1,LOW); 
+    digitalWrite(RIN2,LOW);
+    digitalWrite(LIN1,LOW); 
+    digitalWrite(LIN2,HIGH);
+    delay(150);  
+    digitalWrite(LIN1,HIGH); 
+    digitalWrite(LIN2,LOW);
+    delay(150);
+    digitalWrite(LIN1,LOW); 
+    digitalWrite(LIN2,HIGH);
+    delay(150);
+    digitalWrite(LIN1,LOW); 
+    digitalWrite(LIN2,LOW);
+    delay(150);
+    }
+    }
+  if(x=='2')
+  {
+    
+    digitalWrite(RIN1,LOW);
+    digitalWrite(RIN2,LOW);
+    digitalWrite(LIN1,LOW);
+    digitalWrite(LIN2,LOW);
+  
+ }
+ 
+ 
+}
 
 # testing phase
 |function|planned input for the function|test procedures for checking the function|expected output for the function|actual output after testing|pass\fail|
