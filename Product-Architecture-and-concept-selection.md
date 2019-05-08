@@ -98,3 +98,5 @@
 ### Concept designs
 
 ![](https://user-images.githubusercontent.com/47130924/57348202-de390500-7172-11e9-89ee-5affd723e6e2.jpeg)  
+
+![](https://user-images.githubusercontent.com/47130924/57348268-16d8de80-7173-11e9-9808-2bfa7b17763f.jpeg)
